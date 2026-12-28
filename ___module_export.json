@@ -1,0 +1,2871 @@
+{
+  "creator": "Yosys 0.68+106 (git sha1 c92678eb2-dirty, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "modules": {
+    "uart_rx": {
+      "attributes": {
+        "dynports": 1,
+        "cells_not_processed": 1,
+        "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:1.1-96.10"
+      },
+      "parameter_default_values": {
+        "BAUD_RATE": 115200,
+        "CLK_FREQ": 27000000
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "rx": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "rx_data": {
+          "direction": "output",
+          "bits": [ 5, 6, 7, 8, 9, 10, 11, 12 ]
+        },
+        "rx_done": {
+          "direction": "output",
+          "bits": [ 13 ]
+        }
+      },
+      "cells": {
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:62$15": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 1,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:62.38-62.54"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ "1" ],
+            "Y": [ 22, 23, 24, 25, 26, 27, 28, 29 ]
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:73$27": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 3,
+            "B_SIGNED": 0,
+            "B_WIDTH": 1,
+            "Y_WIDTH": 3
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:73.38-73.54"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ "1" ],
+            "Y": [ 33, 34, 35 ]
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:76$28": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 1,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:76.34-76.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ "1" ],
+            "Y": [ 36, 37, 38, 39, 40, 41, 42, 43 ]
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:87$30": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 1,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:87.34-87.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ "1" ],
+            "Y": [ 44, 45, 46, 47, 48, 49, 50, 51 ]
+          }
+        },
+        "$and$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$22": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 8,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 6, 7, 8, 9, 10, 11, 12 ],
+            "B": [ 52, 53, 54, 55, 56, 57, 58, 59 ],
+            "Y": [ 60, 61, 62, 63, 64, 65, 66, 67 ]
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57$14": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 8,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.24-57.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ "1", "0", "1", "0", "1", "1", "1", "0" ],
+            "Y": [ 68 ]
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66$16": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 8,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ "1", "0", "0", "1", "0", "1", "1", "1" ],
+            "Y": [ 69 ]
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69$26": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 3,
+            "B_SIGNED": 0,
+            "B_WIDTH": 3,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69.25-69.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 70 ]
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79$29": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 8,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.20-79.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ "1", "0", "0", "1", "0", "1", "1", "1" ],
+            "Y": [ 71 ]
+          }
+        },
+        "$logic_not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:30$3": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 1,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:30.9-30.13"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$logic_not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39$8": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 1,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$logic_not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:49$13": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 1,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:49.21-49.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$neg$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$19": {
+          "hide_name": 1,
+          "type": "$neg",
+          "parameters": {
+            "A_SIGNED": 1,
+            "A_WIDTH": 4,
+            "Y_WIDTH": 4
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, "0" ],
+            "Y": [ 76, 77, 78, 79 ]
+          }
+        },
+        "$neg$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$23": {
+          "hide_name": 1,
+          "type": "$neg",
+          "parameters": {
+            "A_SIGNED": 1,
+            "A_WIDTH": 4,
+            "Y_WIDTH": 4
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32, "0" ],
+            "Y": [ 80, 81, 82, 83 ]
+          }
+        },
+        "$not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$21": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 84, 85, 86, 87, 88, 89, 90, 91 ],
+            "Y": [ 52, 53, 54, 55, 56, 57, 58, 59 ]
+          }
+        },
+        "$or$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$25": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 8,
+            "B_SIGNED": 0,
+            "B_WIDTH": 8,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 60, 61, 62, 63, 64, 65, 66, 67 ],
+            "B": [ 92, 93, 94, 95, 96, 97, 98, 99 ],
+            "Y": [ 100, 101, 102, 103, 104, 105, 106, 107 ]
+          }
+        },
+        "$procdff$153": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 108, 109, 110, 111, 112, 113, 114, 115 ],
+            "Q": [ 5, 6, 7, 8, 9, 10, 11, 12 ]
+          }
+        },
+        "$procdff$154": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 116 ],
+            "Q": [ 13 ]
+          }
+        },
+        "$procdff$155": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 2
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 117, 118 ],
+            "Q": [ 119, 120 ]
+          }
+        },
+        "$procdff$156": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 121, 122, 123, 124, 125, 126, 127, 128 ],
+            "Q": [ 14, 15, 16, 17, 18, 19, 20, 21 ]
+          }
+        },
+        "$procdff$157": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 3
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 129, 130, 131 ],
+            "Q": [ 30, 31, 32 ]
+          }
+        },
+        "$procdff$158": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 3
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ "x", "x", "x" ],
+            "Q": [ 132, 133, 134 ]
+          }
+        },
+        "$procdff$159": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ "x", "x", "x", "x", "x", "x", "x", "x" ],
+            "Q": [ 135, 136, 137, 138, 139, 140, 141, 142 ]
+          }
+        },
+        "$procdff$160": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": 1,
+            "WIDTH": 3
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:29.1-35.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 143, 144, 145 ],
+            "Q": [ 146, 147, 74 ]
+          }
+        },
+        "$procmux$100": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:53.21-53.31|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:53.17-64.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 148, 149, 150 ],
+            "B": [ 30, 31, 32 ],
+            "S": [ 74 ],
+            "Y": [ 151, 152, 153 ]
+          }
+        },
+        "$procmux$102_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:51.20-51.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "0" ],
+            "Y": [ 154 ]
+          }
+        },
+        "$procmux$104": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0" ],
+            "B": [ 155, 156, 157 ],
+            "S": [ 3 ],
+            "Y": [ 129, 130, 131 ]
+          }
+        },
+        "$procmux$107": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.20-79.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.17-88.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44, 45, 46, 47, 48, 49, 50, 51 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 71 ],
+            "Y": [ 158, 159, 160, 161, 162, 163, 164, 165 ]
+          }
+        },
+        "$procmux$109": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": 3,
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "B": [ 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181 ],
+            "S": [ 182, 183, 184 ],
+            "Y": [ 185, 186, 187, 188, 189, 190, 191, 192 ]
+          }
+        },
+        "$procmux$110_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "Y": [ 182 ]
+          }
+        },
+        "$procmux$112": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.17-77.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 36, 37, 38, 39, 40, 41, 42, 43 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 69 ],
+            "Y": [ 166, 167, 168, 169, 170, 171, 172, 173 ]
+          }
+        },
+        "$procmux$114_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 183 ]
+          }
+        },
+        "$procmux$116": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.24-57.51|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.21-63.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22, 23, 24, 25, 26, 27, 28, 29 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 68 ],
+            "Y": [ 193, 194, 195, 196, 197, 198, 199, 200 ]
+          }
+        },
+        "$procmux$119": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:53.21-53.31|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:53.17-64.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 193, 194, 195, 196, 197, 198, 199, 200 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 74 ],
+            "Y": [ 174, 175, 176, 177, 178, 179, 180, 181 ]
+          }
+        },
+        "$procmux$121_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:51.20-51.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "0" ],
+            "Y": [ 184 ]
+          }
+        },
+        "$procmux$123": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "B": [ 185, 186, 187, 188, 189, 190, 191, 192 ],
+            "S": [ 3 ],
+            "Y": [ 121, 122, 123, 124, 125, 126, 127, 128 ]
+          }
+        },
+        "$procmux$126": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.20-79.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.17-88.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "0" ],
+            "S": [ 71 ],
+            "Y": [ 201, 202 ]
+          }
+        },
+        "$procmux$128": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": 4,
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ 201, 202, 203, 204, 205, 206, 207, 208 ],
+            "S": [ 209, 210, 211, 212 ],
+            "Y": [ 213, 214 ]
+          }
+        },
+        "$procmux$129_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "Y": [ 209 ]
+          }
+        },
+        "$procmux$132": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69.25-69.42|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69.21-74.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "S": [ 70 ],
+            "Y": [ 215, 216 ]
+          }
+        },
+        "$procmux$134": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.17-77.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ 215, 216 ],
+            "S": [ 69 ],
+            "Y": [ 203, 204 ]
+          }
+        },
+        "$procmux$136_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 210 ]
+          }
+        },
+        "$procmux$138": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.24-57.51|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.21-63.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "S": [ 68 ],
+            "Y": [ 217, 218 ]
+          }
+        },
+        "$procmux$141": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:53.21-53.31|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:53.17-64.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 217, 218 ],
+            "B": [ "0", "0" ],
+            "S": [ 74 ],
+            "Y": [ 205, 206 ]
+          }
+        },
+        "$procmux$143_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:51.20-51.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "0" ],
+            "Y": [ 211 ]
+          }
+        },
+        "$procmux$144": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:49.21-49.32|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:49.17-51.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "0" ],
+            "B": [ 119, 120 ],
+            "S": [ 74 ],
+            "Y": [ 207, 208 ]
+          }
+        },
+        "$procmux$146_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.21-47.21|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "Y": [ 212 ]
+          }
+        },
+        "$procmux$148": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 2
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0" ],
+            "B": [ 213, 214 ],
+            "S": [ 3 ],
+            "Y": [ 117, 118 ]
+          }
+        },
+        "$procmux$151": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:30.9-30.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:30.5-34.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1", "1" ],
+            "B": [ 4, 146, 147 ],
+            "S": [ 3 ],
+            "Y": [ 143, 144, 145 ]
+          }
+        },
+        "$procmux$36": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.17-77.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5, 6, 7, 8, 9, 10, 11, 12 ],
+            "B": [ 100, 101, 102, 103, 104, 105, 106, 107 ],
+            "S": [ 69 ],
+            "Y": [ 219, 220, 221, 222, 223, 224, 225, 226 ]
+          }
+        },
+        "$procmux$38": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x", "x", "x", "x", "x", "x" ],
+            "B": [ 219, 220, 221, 222, 223, 224, 225, 226 ],
+            "S": [ 227 ],
+            "Y": [ 228, 229, 230, 231, 232, 233, 234, 235 ]
+          }
+        },
+        "$procmux$39_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 227 ]
+          }
+        },
+        "$procmux$41": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x", "x", "x", "x", "x", "x" ],
+            "B": [ 228, 229, 230, 231, 232, 233, 234, 235 ],
+            "S": [ 3 ],
+            "Y": [ 236, 237, 238, 239, 240, 241, 242, 243 ]
+          }
+        },
+        "$procmux$45": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.17-77.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 132, 133, 134 ],
+            "B": [ 30, 31, 32 ],
+            "S": [ 69 ],
+            "Y": [ 244, 245, 246 ]
+          }
+        },
+        "$procmux$47": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 244, 245, 246 ],
+            "S": [ 247 ],
+            "Y": [ 248, 249, 250 ]
+          }
+        },
+        "$procmux$48_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 247 ]
+          }
+        },
+        "$procmux$50": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 248, 249, 250 ],
+            "S": [ 3 ],
+            "Y": [ 251, 252, 253 ]
+          }
+        },
+        "$procmux$52": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": 4,
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x", "x", "x", "x", "x", "x" ],
+            "B": [ 5, 6, 7, 8, 9, 10, 11, 12, 236, 237, 238, 239, 240, 241, 242, 243, 5, 6, 7, 8, 9, 10, 11, 12, 5, 6, 7, 8, 9, 10, 11, 12 ],
+            "S": [ 254, 255, 256, 257 ],
+            "Y": [ 258, 259, 260, 261, 262, 263, 264, 265 ]
+          }
+        },
+        "$procmux$53_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "Y": [ 254 ]
+          }
+        },
+        "$procmux$54_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 255 ]
+          }
+        },
+        "$procmux$55_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:51.20-51.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "0" ],
+            "Y": [ 256 ]
+          }
+        },
+        "$procmux$56_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.21-47.21|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "Y": [ 257 ]
+          }
+        },
+        "$procmux$58": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x", "x", "x", "x", "x", "x" ],
+            "B": [ 258, 259, 260, 261, 262, 263, 264, 265 ],
+            "S": [ 3 ],
+            "Y": [ 266, 267, 268, 269, 270, 271, 272, 273 ]
+          }
+        },
+        "$procmux$60": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": 4,
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 132, 133, 134, 251, 252, 253, 132, 133, 134, 132, 133, 134 ],
+            "S": [ 274, 275, 276, 277 ],
+            "Y": [ 278, 279, 280 ]
+          }
+        },
+        "$procmux$61_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "Y": [ 274 ]
+          }
+        },
+        "$procmux$62_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 275 ]
+          }
+        },
+        "$procmux$63_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:51.20-51.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "0" ],
+            "Y": [ 276 ]
+          }
+        },
+        "$procmux$64_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.21-47.21|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "Y": [ 277 ]
+          }
+        },
+        "$procmux$66": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x", "x", "x" ],
+            "B": [ 278, 279, 280 ],
+            "S": [ 3 ],
+            "Y": [ 281, 282, 283 ]
+          }
+        },
+        "$procmux$69": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 1
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:83.25-83.35|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:83.21-85.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 74 ],
+            "Y": [ 284 ]
+          }
+        },
+        "$procmux$71": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.20-79.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.17-88.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 284 ],
+            "S": [ 71 ],
+            "Y": [ 285 ]
+          }
+        },
+        "$procmux$73": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 285 ],
+            "S": [ 286 ],
+            "Y": [ 287 ]
+          }
+        },
+        "$procmux$74_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "Y": [ 286 ]
+          }
+        },
+        "$procmux$76": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 287 ],
+            "S": [ 3 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$procmux$79": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 8
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "B": [ 266, 267, 268, 269, 270, 271, 272, 273 ],
+            "S": [ 3 ],
+            "Y": [ 108, 109, 110, 111, 112, 113, 114, 115 ]
+          }
+        },
+        "$procmux$82": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.5-91.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 132, 133, 134 ],
+            "B": [ 281, 282, 283 ],
+            "S": [ 3 ],
+            "Y": [ 288, 289, 290 ]
+          }
+        },
+        "$procmux$85": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.20-79.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.17-88.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 71 ],
+            "Y": [ 291, 292, 293 ]
+          }
+        },
+        "$procmux$87": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": 3,
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ 291, 292, 293, 294, 295, 296, 151, 152, 153 ],
+            "S": [ 297, 298, 154 ],
+            "Y": [ 155, 156, 157 ]
+          }
+        },
+        "$procmux$88_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:77.20-77.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "1", "1" ],
+            "Y": [ 297 ]
+          }
+        },
+        "$procmux$91": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69.25-69.42|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69.21-74.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33, 34, 35 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 70 ],
+            "Y": [ 299, 300, 301 ]
+          }
+        },
+        "$procmux$93": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.17-77.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ 299, 300, 301 ],
+            "S": [ 69 ],
+            "Y": [ 294, 295, 296 ]
+          }
+        },
+        "$procmux$95_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 2,
+            "B_SIGNED": 0,
+            "B_WIDTH": 2,
+            "Y_WIDTH": 1
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:64.20-64.20|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:47.9-90.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ "0", "1" ],
+            "Y": [ 298 ]
+          }
+        },
+        "$procmux$97": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": 3
+          },
+          "attributes": {
+            "full_case": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.24-57.51|/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.21-63.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30, 31, 32 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 68 ],
+            "Y": [ 148, 149, 150 ]
+          }
+        },
+        "$shift$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$20": {
+          "hide_name": 1,
+          "type": "$shift",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 1,
+            "B_SIGNED": 1,
+            "B_WIDTH": 4,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 76, 77, 78, 79 ],
+            "Y": [ 84, 85, 86, 87, 88, 89, 90, 91 ]
+          }
+        },
+        "$shift$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$24": {
+          "hide_name": 1,
+          "type": "$shift",
+          "parameters": {
+            "A_SIGNED": 0,
+            "A_WIDTH": 1,
+            "B_SIGNED": 1,
+            "B_WIDTH": 4,
+            "Y_WIDTH": 8
+          },
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "B": [ 80, 81, 82, 83 ],
+            "Y": [ 92, 93, 94, 95, 96, 97, 98, 99 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0$bitselwrite$pos$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$1[2:0]$6": {
+          "hide_name": 1,
+          "bits": [ 288, 289, 290 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$0$lookahead\\rx_data$4[7:0]$7": {
+          "hide_name": 1,
+          "bits": [ 108, 109, 110, 111, 112, 113, 114, 115 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$0\\bit_index[2:0]": {
+          "hide_name": 1,
+          "bits": [ 129, 130, 131 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$0\\clk_count[7:0]": {
+          "hide_name": 1,
+          "bits": [ 121, 122, 123, 124, 125, 126, 127, 128 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$0\\rx_data[7:0]": {
+          "hide_name": 1,
+          "bits": [ 108, 109, 110, 111, 112, 113, 114, 115 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$0\\rx_done[0:0]": {
+          "hide_name": 1,
+          "bits": [ 116 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$0\\rx_sync[2:0]": {
+          "hide_name": 1,
+          "bits": [ 143, 144, 145 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:29.1-35.4"
+          }
+        },
+        "$0\\state[1:0]": {
+          "hide_name": 1,
+          "bits": [ 117, 118 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$1$bitselwrite$pos$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$1[2:0]$9": {
+          "hide_name": 1,
+          "bits": [ 288, 289, 290 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$1$lookahead\\rx_data$4[7:0]$10": {
+          "hide_name": 1,
+          "bits": [ 108, 109, 110, 111, 112, 113, 114, 115 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$1\\bit_index[2:0]": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0" ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:26.11-26.24"
+          }
+        },
+        "$1\\clk_count[7:0]": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:23.27-23.40"
+          }
+        },
+        "$1\\rx_sync[2:0]": {
+          "hide_name": 1,
+          "bits": [ "1", "1", "1" ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:25.11-25.27"
+          }
+        },
+        "$2$bitselwrite$pos$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$1[2:0]$11": {
+          "hide_name": 1,
+          "bits": [ 281, 282, 283 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$2$lookahead\\rx_data$4[7:0]$12": {
+          "hide_name": 1,
+          "bits": [ 266, 267, 268, 269, 270, 271, 272, 273 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$3$bitselwrite$pos$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$1[2:0]$17": {
+          "hide_name": 1,
+          "bits": [ 251, 252, 253 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$3$lookahead\\rx_data$4[7:0]$18": {
+          "hide_name": 1,
+          "bits": [ 236, 237, 238, 239, 240, 241, 242, 243 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:38.1-92.4"
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:62$15_Y": {
+          "hide_name": 1,
+          "bits": [ 22, 23, 24, 25, 26, 27, 28, 29 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:62.38-62.54"
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:73$27_Y": {
+          "hide_name": 1,
+          "bits": [ 33, 34, 35 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:73.38-73.54"
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:76$28_Y": {
+          "hide_name": 1,
+          "bits": [ 36, 37, 38, 39, 40, 41, 42, 43 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:76.34-76.50"
+          }
+        },
+        "$add$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:87$30_Y": {
+          "hide_name": 1,
+          "bits": [ 44, 45, 46, 47, 48, 49, 50, 51 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:87.34-87.50"
+          }
+        },
+        "$and$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$22_Y": {
+          "hide_name": 1,
+          "bits": [ 60, 61, 62, 63, 64, 65, 66, 67 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$bitselwrite$pos$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$1": {
+          "hide_name": 1,
+          "bits": [ 132, 133, 134 ],
+          "attributes": {
+            "nosync": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57$14_Y": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:57.24-57.51"
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66$16_Y": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:66.20-66.49"
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69$26_Y": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:69.25-69.42"
+          }
+        },
+        "$eq$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79$29_Y": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:79.20-79.49"
+          }
+        },
+        "$logic_not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:30$3_Y": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:30.9-30.13"
+          }
+        },
+        "$logic_not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39$8_Y": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:39.9-39.13"
+          }
+        },
+        "$logic_not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:49$13_Y": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:49.21-49.32"
+          }
+        },
+        "$lookahead\\rx_data$4": {
+          "hide_name": 1,
+          "bits": [ 135, 136, 137, 138, 139, 140, 141, 142 ],
+          "attributes": {
+            "nosync": 1,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.28"
+          }
+        },
+        "$neg$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$19_Y": {
+          "hide_name": 1,
+          "bits": [ 76, 77, 78, 79 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$neg$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$23_Y": {
+          "hide_name": 1,
+          "bits": [ 80, 81, 82, 83 ],
+          "signed": 1,
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$not$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$21_Y": {
+          "hide_name": 1,
+          "bits": [ 52, 53, 54, 55, 56, 57, 58, 59 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$or$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$25_Y": {
+          "hide_name": 1,
+          "bits": [ 100, 101, 102, 103, 104, 105, 106, 107 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$procmux$100_Y": {
+          "hide_name": 1,
+          "bits": [ 151, 152, 153 ],
+          "attributes": {
+          }
+        },
+        "$procmux$101_CMP": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$procmux$102_CMP": {
+          "hide_name": 1,
+          "bits": [ 154 ],
+          "attributes": {
+          }
+        },
+        "$procmux$104_Y": {
+          "hide_name": 1,
+          "bits": [ 129, 130, 131 ],
+          "attributes": {
+          }
+        },
+        "$procmux$105_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$107_Y": {
+          "hide_name": 1,
+          "bits": [ 158, 159, 160, 161, 162, 163, 164, 165 ],
+          "attributes": {
+          }
+        },
+        "$procmux$108_CMP": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$procmux$109_Y": {
+          "hide_name": 1,
+          "bits": [ 185, 186, 187, 188, 189, 190, 191, 192 ],
+          "attributes": {
+          }
+        },
+        "$procmux$110_CMP": {
+          "hide_name": 1,
+          "bits": [ 182 ],
+          "attributes": {
+          }
+        },
+        "$procmux$112_Y": {
+          "hide_name": 1,
+          "bits": [ 166, 167, 168, 169, 170, 171, 172, 173 ],
+          "attributes": {
+          }
+        },
+        "$procmux$113_CMP": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$procmux$114_CMP": {
+          "hide_name": 1,
+          "bits": [ 183 ],
+          "attributes": {
+          }
+        },
+        "$procmux$116_Y": {
+          "hide_name": 1,
+          "bits": [ 193, 194, 195, 196, 197, 198, 199, 200 ],
+          "attributes": {
+          }
+        },
+        "$procmux$117_CMP": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$procmux$119_Y": {
+          "hide_name": 1,
+          "bits": [ 174, 175, 176, 177, 178, 179, 180, 181 ],
+          "attributes": {
+          }
+        },
+        "$procmux$120_CMP": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$procmux$121_CMP": {
+          "hide_name": 1,
+          "bits": [ 184 ],
+          "attributes": {
+          }
+        },
+        "$procmux$123_Y": {
+          "hide_name": 1,
+          "bits": [ 121, 122, 123, 124, 125, 126, 127, 128 ],
+          "attributes": {
+          }
+        },
+        "$procmux$124_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$126_Y": {
+          "hide_name": 1,
+          "bits": [ 201, 202 ],
+          "attributes": {
+          }
+        },
+        "$procmux$127_CMP": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$procmux$128_Y": {
+          "hide_name": 1,
+          "bits": [ 213, 214 ],
+          "attributes": {
+          }
+        },
+        "$procmux$129_CMP": {
+          "hide_name": 1,
+          "bits": [ 209 ],
+          "attributes": {
+          }
+        },
+        "$procmux$132_Y": {
+          "hide_name": 1,
+          "bits": [ 215, 216 ],
+          "attributes": {
+          }
+        },
+        "$procmux$133_CMP": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$procmux$134_Y": {
+          "hide_name": 1,
+          "bits": [ 203, 204 ],
+          "attributes": {
+          }
+        },
+        "$procmux$135_CMP": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$procmux$136_CMP": {
+          "hide_name": 1,
+          "bits": [ 210 ],
+          "attributes": {
+          }
+        },
+        "$procmux$138_Y": {
+          "hide_name": 1,
+          "bits": [ 217, 218 ],
+          "attributes": {
+          }
+        },
+        "$procmux$139_CMP": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$procmux$141_Y": {
+          "hide_name": 1,
+          "bits": [ 205, 206 ],
+          "attributes": {
+          }
+        },
+        "$procmux$142_CMP": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$procmux$143_CMP": {
+          "hide_name": 1,
+          "bits": [ 211 ],
+          "attributes": {
+          }
+        },
+        "$procmux$144_Y": {
+          "hide_name": 1,
+          "bits": [ 207, 208 ],
+          "attributes": {
+          }
+        },
+        "$procmux$145_CMP": {
+          "hide_name": 1,
+          "bits": [ 75 ],
+          "attributes": {
+          }
+        },
+        "$procmux$146_CMP": {
+          "hide_name": 1,
+          "bits": [ 212 ],
+          "attributes": {
+          }
+        },
+        "$procmux$148_Y": {
+          "hide_name": 1,
+          "bits": [ 117, 118 ],
+          "attributes": {
+          }
+        },
+        "$procmux$149_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$151_Y": {
+          "hide_name": 1,
+          "bits": [ 143, 144, 145 ],
+          "attributes": {
+          }
+        },
+        "$procmux$152_CMP": {
+          "hide_name": 1,
+          "bits": [ 72 ],
+          "attributes": {
+          }
+        },
+        "$procmux$36_Y": {
+          "hide_name": 1,
+          "bits": [ 219, 220, 221, 222, 223, 224, 225, 226 ],
+          "attributes": {
+          }
+        },
+        "$procmux$37_CMP": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$procmux$38_Y": {
+          "hide_name": 1,
+          "bits": [ 228, 229, 230, 231, 232, 233, 234, 235 ],
+          "attributes": {
+          }
+        },
+        "$procmux$39_CMP": {
+          "hide_name": 1,
+          "bits": [ 227 ],
+          "attributes": {
+          }
+        },
+        "$procmux$41_Y": {
+          "hide_name": 1,
+          "bits": [ 236, 237, 238, 239, 240, 241, 242, 243 ],
+          "attributes": {
+          }
+        },
+        "$procmux$42_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$45_Y": {
+          "hide_name": 1,
+          "bits": [ 244, 245, 246 ],
+          "attributes": {
+          }
+        },
+        "$procmux$46_CMP": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$procmux$47_Y": {
+          "hide_name": 1,
+          "bits": [ 248, 249, 250 ],
+          "attributes": {
+          }
+        },
+        "$procmux$48_CMP": {
+          "hide_name": 1,
+          "bits": [ 247 ],
+          "attributes": {
+          }
+        },
+        "$procmux$50_Y": {
+          "hide_name": 1,
+          "bits": [ 251, 252, 253 ],
+          "attributes": {
+          }
+        },
+        "$procmux$51_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$52_Y": {
+          "hide_name": 1,
+          "bits": [ 258, 259, 260, 261, 262, 263, 264, 265 ],
+          "attributes": {
+          }
+        },
+        "$procmux$53_CMP": {
+          "hide_name": 1,
+          "bits": [ 254 ],
+          "attributes": {
+          }
+        },
+        "$procmux$54_CMP": {
+          "hide_name": 1,
+          "bits": [ 255 ],
+          "attributes": {
+          }
+        },
+        "$procmux$55_CMP": {
+          "hide_name": 1,
+          "bits": [ 256 ],
+          "attributes": {
+          }
+        },
+        "$procmux$56_CMP": {
+          "hide_name": 1,
+          "bits": [ 257 ],
+          "attributes": {
+          }
+        },
+        "$procmux$58_Y": {
+          "hide_name": 1,
+          "bits": [ 266, 267, 268, 269, 270, 271, 272, 273 ],
+          "attributes": {
+          }
+        },
+        "$procmux$59_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$60_Y": {
+          "hide_name": 1,
+          "bits": [ 278, 279, 280 ],
+          "attributes": {
+          }
+        },
+        "$procmux$61_CMP": {
+          "hide_name": 1,
+          "bits": [ 274 ],
+          "attributes": {
+          }
+        },
+        "$procmux$62_CMP": {
+          "hide_name": 1,
+          "bits": [ 275 ],
+          "attributes": {
+          }
+        },
+        "$procmux$63_CMP": {
+          "hide_name": 1,
+          "bits": [ 276 ],
+          "attributes": {
+          }
+        },
+        "$procmux$64_CMP": {
+          "hide_name": 1,
+          "bits": [ 277 ],
+          "attributes": {
+          }
+        },
+        "$procmux$66_Y": {
+          "hide_name": 1,
+          "bits": [ 281, 282, 283 ],
+          "attributes": {
+          }
+        },
+        "$procmux$67_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$69_Y": {
+          "hide_name": 1,
+          "bits": [ 284 ],
+          "attributes": {
+          }
+        },
+        "$procmux$70_CMP": {
+          "hide_name": 1,
+          "bits": [ 74 ],
+          "attributes": {
+          }
+        },
+        "$procmux$71_Y": {
+          "hide_name": 1,
+          "bits": [ 285 ],
+          "attributes": {
+          }
+        },
+        "$procmux$72_CMP": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$procmux$73_Y": {
+          "hide_name": 1,
+          "bits": [ 287 ],
+          "attributes": {
+          }
+        },
+        "$procmux$74_CMP": {
+          "hide_name": 1,
+          "bits": [ 286 ],
+          "attributes": {
+          }
+        },
+        "$procmux$76_Y": {
+          "hide_name": 1,
+          "bits": [ 116 ],
+          "attributes": {
+          }
+        },
+        "$procmux$77_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$79_Y": {
+          "hide_name": 1,
+          "bits": [ 108, 109, 110, 111, 112, 113, 114, 115 ],
+          "attributes": {
+          }
+        },
+        "$procmux$80_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$82_Y": {
+          "hide_name": 1,
+          "bits": [ 288, 289, 290 ],
+          "attributes": {
+          }
+        },
+        "$procmux$83_CMP": {
+          "hide_name": 1,
+          "bits": [ 73 ],
+          "attributes": {
+          }
+        },
+        "$procmux$85_Y": {
+          "hide_name": 1,
+          "bits": [ 291, 292, 293 ],
+          "attributes": {
+          }
+        },
+        "$procmux$86_CMP": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$procmux$87_Y": {
+          "hide_name": 1,
+          "bits": [ 155, 156, 157 ],
+          "attributes": {
+          }
+        },
+        "$procmux$88_CMP": {
+          "hide_name": 1,
+          "bits": [ 297 ],
+          "attributes": {
+          }
+        },
+        "$procmux$91_Y": {
+          "hide_name": 1,
+          "bits": [ 299, 300, 301 ],
+          "attributes": {
+          }
+        },
+        "$procmux$92_CMP": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$procmux$93_Y": {
+          "hide_name": 1,
+          "bits": [ 294, 295, 296 ],
+          "attributes": {
+          }
+        },
+        "$procmux$94_CMP": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$procmux$95_CMP": {
+          "hide_name": 1,
+          "bits": [ 298 ],
+          "attributes": {
+          }
+        },
+        "$procmux$97_Y": {
+          "hide_name": 1,
+          "bits": [ 148, 149, 150 ],
+          "attributes": {
+          }
+        },
+        "$procmux$98_CMP": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$shift$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$20_Y": {
+          "hide_name": 1,
+          "bits": [ 84, 85, 86, 87, 88, 89, 90, 91 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "$shift$/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68$24_Y": {
+          "hide_name": 1,
+          "bits": [ 92, 93, 94, 95, 96, 97, 98, 99 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:68.21-68.53"
+          }
+        },
+        "bit_index": {
+          "hide_name": 0,
+          "bits": [ 30, 31, 32 ],
+          "attributes": {
+            "init": 0,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:26.11-26.20"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:5.16-5.19"
+          }
+        },
+        "clk_count": {
+          "hide_name": 0,
+          "bits": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+          "attributes": {
+            "init": 0,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:23.27-23.36"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:6.16-6.19"
+          }
+        },
+        "rx": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:7.16-7.18"
+          }
+        },
+        "rx_data": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8, 9, 10, 11, 12 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:8.22-8.29"
+          }
+        },
+        "rx_done": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:9.16-9.23"
+          }
+        },
+        "rx_sync": {
+          "hide_name": 0,
+          "bits": [ 146, 147, 74 ],
+          "attributes": {
+            "init": 7,
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:25.11-25.18"
+          }
+        },
+        "state": {
+          "hide_name": 0,
+          "bits": [ 119, 120 ],
+          "attributes": {
+            "src": "/home/facundolg/Documents/code/tang_nano/serial-uart-verification/rtl/uart_rx.v:17.11-17.16"
+          }
+        }
+      }
+    }
+  }
+}
