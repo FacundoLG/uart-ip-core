@@ -80,19 +80,8 @@ module test;
     end
 
 
-    reg rx_done_prev;
-    reg [1:0] state_prev;
-    // Capture the value of rx_done on every clock cycle
-    always @(posedge clk) begin
-        if (!rst) begin
-            rx_done_prev <= 1'b0;
-            state_prev <= 2'b00;
-        end else begin
-            rx_done_prev <= rx_done; // Saves current rx_done to check on the NEXT cycle
-            state_prev <= dut.state;
-        end
-    end
 
+    
     integer k;
     reg [7:0] random_byte;
     integer  delay_cycles;
@@ -165,19 +154,16 @@ module test;
         $finish;
     end
 
-    always @(posedge clk) begin
-        if (rst) begin
-            if (rx_done_prev === 1'b1) begin
-                assert (rx_done === 1'b0) 
-                else   $error("[ASSERT FAIL] rx_done stayed HIGH for more than 1 cycle");
-            end
 
+    // Concurrent Assertion: If rx_done was HIGH in the previous cycle, it must be LOW now.
+    assert property (
+        @(posedge clk) disable iff (rst)
+        $past(rx_done) |-> !rx_done
+    ) else $error("[ASSERT FAIL] rx_done stayed HIGH for more than 1 cycle");
 
-            if (rx_done === 1'b1) begin
-                assert (state_prev === 2'b11) 
-                else   $error("[ASSERT FAIL] rx_done pulsed outside STOP state");
-            end        
-        end
-    end
+    assert property (
+        @(posedge clk) disable iff (rst)
+        rx_done |-> $past(dut.state) === 2'b11 
+    ) else $error("[ASSERT FAIL] rx_done pulsed outside STOP state");
 
 endmodule
