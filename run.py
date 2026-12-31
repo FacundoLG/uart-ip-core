@@ -3,12 +3,12 @@ import random
 import sys
 import argparse
 
-# Project Conf
+# Project Configuration
 TOP = "top"
 CST = "constraints/tangnano9k.cst"
 TOP_TB = "tb/uart_rx_tb.sv"
-RTL_SOURCES = ["rtl/uart_rx.v","rtl/top.v"]
-SIM_BIN = "./obj_dir/Vtest"
+RTL_SOURCES = ["rtl/uart_rx.v","rtl/uart_tx.v","rtl/top.v"]
+SIM_BIN = "./obj_dir/Vuart_rx_tb"
 
 def run_cmd(cmd):
     print(f"Running: {' '.join(cmd)}")
@@ -23,7 +23,7 @@ def run_cmd(cmd):
 def compile():
     verilator_cmd = [
     "verilator", "--binary", "--timing", "-sv","-Wno-fatal", "-j", "0",
-    "--top-module", "test", TOP_TB
+    "--top-module", "uart_rx_tb", TOP_TB
     ] + RTL_SOURCES
     
     if run_cmd(verilator_cmd) is False:
@@ -46,7 +46,6 @@ def simulate_seed(seed):
         sys.exit(1)
     else:
         print(f"Run PASSED!! (Seed: {seed})")
-
 
 
 def simulate_regression(num_runs=5):
@@ -102,11 +101,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="UART Verification Script")
     parser.add_argument("--seed", type=int,help="Run a specific seed")
     parser.add_argument("--count",type=int,default=5,help="Number of random seeds")
-    
+    parser.add_argument("--flash", action="store_true", help="Build and flash to FPGA")
+
+
     args= parser.parse_args()
     if args.seed is not None:
         simulate_seed(args.seed)
     else:
         simulate_regression(args.count)
-
-    build_and_flash(TOP,CST)
+    
+    if args.flash:
+        build_and_flash(TOP,CST)

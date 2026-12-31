@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module test;
+module uart_rx_tb;
     localparam CLK_FREQ = 27_000_000;
     localparam BAUD_RATE = 115_000;
 

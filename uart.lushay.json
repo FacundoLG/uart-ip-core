@@ -1,7 +1,0 @@
-{
-    "name": "uart",
-    "includedFiles": "all",
-    "board": "tangnano9k",
-    "constraintsFile": "./constraints/tangnano9k.cst",
-    "testBenches": ["./tb/uart_rx_tb.sv"]
-}
